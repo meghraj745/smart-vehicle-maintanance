@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Vehicle Maintenance Solution</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body {
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    header {
+      background: #0078d7;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      gap: 30px;
+      margin-top: 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 10%;
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .contact {
+      background: #0078d7;
+      color: white;
+      text-align: center;
+      padding: 60px 10%;
+      border-radius: 12px;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+
+    button {
+      background: #ffd700;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Smart Vehicle Maintenance Solution</h2>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Keep Your Vehicle Smart, Safe & Efficient</h1>
+    <p>Monitor, Predict, and Prevent vehicle issues using AI-powered maintenance tracking.</p>
+    <br>
+    <button onclick="alert('Feature coming soon!')">Get Started</button>
+  </section>
+
+  <section id="features">
+    <h2 style="text-align:center;">Core Features</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>🔧 Predictive Maintenance</h3>
+        <p>AI analyzes sensor data to predict failures before they happen, saving time and money.</p>
+      </div>
+      <div class="feature-card">
+        <h3>📊 Real-Time Monitoring</h3>
+        <p>Monitor vehicle performance and health metrics through connected IoT devices.</p>
+      </div>
+      <div class="feature-card">
+        <h3>📍 Nearby Service Centers</h3>
+        <p>Find the nearest authorized service stations when your vehicle needs attention.</p>
+      </div>
+      <div class="feature-card">
+        <h3>🔋 Battery & Engine Check</h3>
+        <p>Automatic alerts for battery health, oil changes, and engine performance issues.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions or want to collaborate?</p>
+    <br>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="Your Name" required style="padding:10px; border-radius:8px; border:none; width:250px;"><br><br>
+      <input type="email" id="email" placeholder="Your Email" required style="padding:10px; border-radius:8px; border:none; width:250px;"><br><br>
+      <textarea id="message" placeholder="Your Message" rows="4" style="padding:10px; border-radius:8px; border:none; width:250px;"></textarea><br><br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Smart Vehicle Maintenance Solution | All Rights Reserved
+  </footer>
+
+  <script>
+    function sendMessage(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      alert(Thank you ${name}! Your message has been received.);
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
